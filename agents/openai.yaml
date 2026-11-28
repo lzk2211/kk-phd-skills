@@ -1,0 +1,4 @@
+interface:
+  display_name: "KK 博士档案"
+  short_description: "基于刘振坤的北邮博士履历开展科研分析、工程复盘、职业规划和跨领域学习"
+  default_prompt: "使用 $kk-phd-skills，结合我的履历与已验证成果，分析我的问题并给出可执行的下一步。"
