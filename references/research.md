@@ -6,23 +6,23 @@
 
 ### RF-STARNet
 
-**RF-STARNet: A Multi-Modal Lightweight Fusion Framework of UAV RF Fingerprinting Identification for Public Low-Altitude Safety**，IEEE Transactions on Vehicular Technology，2026，刘振坤第一作者。作者依次为 Zhenkun Liu、Junsheng Mu、Panhe Hu、Xing Fan、Fenghua Xu、Yin Wang。作者仓库记录 2026-08-13 上线 Early Access。DOI 为 `10.1109/TVT.2026.3721825`。[IEEE Xplore](https://ieeexplore.ieee.org/document/11646477/) · [Crossref 登记](https://api.crossref.org/works/10.1109/TVT.2026.3721825) · [官方代码](https://github.com/lzk2211/RF-STARNet)
+**RF-STARNet: A Multi-Modal Lightweight Fusion Framework of UAV RF Fingerprinting Identification for Public Low-Altitude Safety**，IEEE Transactions on Vehicular Technology，2026，KK 为第一作者。作者仓库记录 2026-08-13 上线 Early Access。DOI 为 `10.1109/TVT.2026.3721825`。[IEEE Xplore](https://ieeexplore.ieee.org/document/11646477/) · [Crossref 登记](https://api.crossref.org/works/10.1109/TVT.2026.3721825) · [官方代码](https://github.com/lzk2211/RF-STARNet)
 
 - 问题：低信噪比条件下的无人机射频指纹识别与轻量计算。频谱分支 SARNet 建模稀疏稳态频谱模式，SSTA 时间分支建模全局自相关等时间结构，结合自适应门控、深监督和正交约束支持特征互补。
 - 报告结果：DroneRFa 数据集识别准确率 81.44%，约 3.8M FLOPs。指标适用于论文的任务和实验设置。比较提升与硬件时延应查原文实验表，板端实时性能需独立实测。
 
 ### 1D-LW-ResNet
 
-**1D-LW-ResNet: High-Efficiency UAV Detector Based on RF Signals**，ICIPNP Fall 2024，Springer CCIS vol. 2595, pp. 260–271。线上出版于 2025-08-20，刘振坤第一作者。作者依次为 Zhenkun Liu、Zhiyue Zhang、Yifei Zhang、Junsheng Mu。DOI 为 `10.1007/978-981-95-1334-5_22`。[Springer 论文页](https://link.springer.com/chapter/10.1007/978-981-95-1334-5_22) · [项目代码](https://github.com/lzk2211/1D_lw_ResNet)
+**1D-LW-ResNet: High-Efficiency UAV Detector Based on RF Signals**，ICIPNP Fall 2024，Springer CCIS vol. 2595, pp. 260–271。线上出版于 2025-08-20，KK 为第一作者。DOI 为 `10.1007/978-981-95-1334-5_22`。[Springer 论文页](https://link.springer.com/chapter/10.1007/978-981-95-1334-5_22) · [项目代码](https://github.com/lzk2211/1D_lw_ResNet)
 
 - 先将二维时频表征沿时间轴聚合，保留中心频率、带宽、频块间距等频谱结构，再用轻量残差模型识别。简历记录模型 0.51 MB、计算量 0.027 GFLOPs。
-- 适合用于回顾从一维频率表征到频谱与时间双分支的研究演进。特定简历曾按用户要求省略此篇，完整论文档案保留。
+- 可用于回顾从一维频率表征到频谱与时间双分支的研究演进。
 
 ## 在审稿件与在研课题
 
 | 工作 | 角色与状态 | 主题 |
 |---|---|---|
-| Passive Wireless Detection of Non-cooperative UAV: Challenges and Possible Directions | 第一作者，IEEE Network 稿件，最近明确记录为大修／修改中 | 围绕检测、定位、识别和部署梳理低 SNR、单信息源及地面固定节点覆盖等瓶颈，讨论轻量 DoA 与分类、多模态被动感知、被动感知与 ISAC 协作、空地协同三维感知。 |
+| Passive Wireless Detection of Non-cooperative UAV: Challenges and Possible Directions | 第一作者，IEEE Network 稿件。最近明确记录为修改中，内容按最新提供的 PDF 核对。 | 归纳探测覆盖受限、可获取信息有限和部署灵活性不足三项挑战，讨论轻量分类与到达角估计、光电与雷达辅助的多模态感知，以及空地协同三维感知。 |
 | Energy-efficient WiFi Sensing with Lightweight Model Architecture and Low Communication Overhead | 第三作者，IEEE TMC 合作稿件，最近明确记录为大修中 | 一维 CSI 轻量感知模型，使用梯度幅值与方向一致性引导稀疏聚合，结合分层联邦学习降低计算与通信成本。 |
 | STF-SBL／STF-SBLNet | 博士课题，进行中 | 围绕多源射频信号联合测向与分类，将阵列空域稀疏性和源级时频结构纳入稀疏贝叶斯框架。已有 DoA 与基于时频掩码的单源分类阶段性验证，联合多源性能、基线与消融仍需证据，深度展开属于后续路线。 |
 
